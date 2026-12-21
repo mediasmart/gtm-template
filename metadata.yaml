@@ -15,6 +15,8 @@
 homepage: "https://www.mediasmart.io"
 documentation: "https://help.mediasmart.io/"
 versions:
+  - sha: b67863f2a2d6a91e1505f0c53eeb7c01ce906537
+    changeNotes: Send events 2-5 when event 1 already fired on the page
   - sha: a37c3cb46cc72e435679d99f85ebcc44953ff325
     changeNotes: Allow cross device tracking
   - sha: ccd3a84785d08416bca92c470cb8fdef809a24cf
